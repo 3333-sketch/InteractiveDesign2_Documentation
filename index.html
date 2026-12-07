@@ -64,6 +64,10 @@ button{font:inherit;color:inherit}
 @keyframes gfill{0%{width:0}85%,100%{width:100%}}
 .g-sc{display:flex;justify-content:space-between;font-size:13px;color:var(--sub)}
 .g-sc b{color:var(--teal-d)}
+/* 마지막: 링크 */
+#links{justify-content:center}
+.links{margin:0 auto;padding-left:1.4em;max-width:1100px;display:flex;flex-direction:column;gap:clamp(16px,3vh,28px);font-size:clamp(16px,1.5vw,22px);line-height:1.6}
+.links a{color:var(--teal-d);word-break:break-all}
 /* 3. 포즈 */
 #poses h2,#video h2{margin:0 0 6px;font-size:clamp(28px,3.4vw,46px);font-weight:500}
 .lead{margin:0 0 clamp(20px,4vh,40px);color:var(--sub);font-size:clamp(15px,1.4vw,19px)}
@@ -254,6 +258,15 @@ body.app-open{overflow:hidden}
       <iframe src="https://drive.google.com/file/d/1JCHLZloIR3CSyxesSjL58D-HrhX_kpUN/preview" title="Check In, Move Along 사용 영상" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe>
     </div>
     <button class="try" type="button" id="tryBtn">실제로 사용해보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </section>
+
+  <!-- 마지막: 링크 -->
+  <section class="sl" id="links" aria-label="링크">
+    <ol class="links">
+      <li>Documentation 페이지 원본 링크: <a href="https://3333-sketch.github.io/InteractiveDesign2_Documentation/">https://3333-sketch.github.io/InteractiveDesign2_Documentation/</a></li>
+      <li>영상 링크(Documentation 페이지에 이미 있음): <a href="https://drive.google.com/file/d/1JCHLZloIR3CSyxesSjL58D-HrhX_kpUN/view?usp=sharing">https://drive.google.com/file/d/1JCHLZloIR3CSyxesSjL58D-HrhX_kpUN/view?usp=sharing</a></li>
+      <li>웹앱 링크(Documentation 페이지에 이미 있음): <a href="https://3333-sketch.github.io/check-in-move-along/">https://3333-sketch.github.io/check-in-move-along/</a></li>
+    </ol>
   </section>
 </main>
 
